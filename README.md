@@ -1,44 +1,55 @@
 <div align="center">
   <h1>Gabriel Ferreira</h1>
+  <p><strong>DevOps and security</strong></p>
+  <a href="https://gabrielferreira.me"><img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/gabrielferreiradevsec/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgOWg0djEySDN6TTUgM2EyIDIgMCAxIDEgMCA0IDIgMiAwIDAgMSAwLTR6TTkgOWg0djJjMS0zIDgtMyA4IDN2N2gtNHYtNmMwLTMtNC0zLTQgMHY2SDl6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  <a href="mailto:gabrielferreiradevsec@outlook.com"><img src="https://img.shields.io/badge/Email-181717?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 </div>
 
 ## About
 
-I'm a security-focused engineer from Brazil with a background in backend systems, APIs, authentication flows, webhooks, and SaaS platforms.
+I'm from Ceará, Brazil, and I study Computer Science at FIAP. I started in backend, building APIs, logins, and webhooks. Now I work on the part that comes before the deploy: pipelines that find leaked secrets, vulnerable packages, and unsafe settings while they are still easy to fix.
 
-My current direction is **Cloud Security and DevSecOps**. I care about security that is practical: reducing exposed services, catching secrets early, improving CI/CD checks, reviewing permissions, and building controls that developers can actually use.
-
-## Focus Areas
-
-- Cloud security fundamentals: IAM, least privilege, logging, exposed resources
-- DevSecOps: secure pipelines, dependency risk, container scanning, IaC checks
-- Application and API security: authentication, authorization, webhooks, abuse prevention
-- Security automation: small tools, readable reports, and repeatable local labs
+Open to work, remote or on-site.
 
 ## Tools & Stack
 
 <div align="center">
-  <p><strong>Cloud, DevOps & Security</strong></p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,githubactions,git" alt="AWS, Docker, Kubernetes, Terraform, Linux, GitHub Actions, Git" />
+  <p><strong>Pipeline security</strong></p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/github-actions.svg" /><img src="logos/light/github-actions.svg" height="72" alt="GitHub Actions" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/gitleaks.svg" /><img src="logos/light/gitleaks.svg" height="72" alt="Gitleaks" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/semgrep.svg" /><img src="logos/light/semgrep.svg" height="72" alt="Semgrep" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/trivy.svg" /><img src="logos/light/trivy.svg" height="72" alt="Trivy" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/checkov.svg" /><img src="logos/light/checkov.svg" height="72" alt="Checkov" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/zap.svg" /><img src="logos/light/zap.svg" height="72" alt="ZAP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/github-security.svg" /><img src="logos/light/github-security.svg" height="72" alt="GitHub Security" /></picture>
   <br /><br />
-  <img src="https://img.shields.io/badge/GitHub%20Security-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Security" />
-  <img src="https://img.shields.io/badge/OWASP%20ZAP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP" />
+  <p><strong>Containers and delivery</strong></p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/docker.svg" /><img src="logos/light/docker.svg" height="72" alt="Docker" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/kubernetes.svg" /><img src="logos/light/kubernetes.svg" height="72" alt="Kubernetes" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/linux.svg" /><img src="logos/light/linux.svg" height="72" alt="Linux" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/git.svg" /><img src="logos/light/git.svg" height="72" alt="Git" /></picture>
   <br /><br />
-  <img src="https://img.shields.io/badge/Semgrep-1F1F1F?style=for-the-badge" alt="Semgrep" />
-  <img src="https://img.shields.io/badge/Gitleaks-181717?style=for-the-badge" alt="Gitleaks" />
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge" alt="Trivy" />
-  <img src="https://img.shields.io/badge/Checkov-5C4EE5?style=for-the-badge" alt="Checkov" />
+  <p><strong>Languages and data</strong></p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/python.svg" /><img src="logos/light/python.svg" height="72" alt="Python" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/bash.svg" /><img src="logos/light/bash.svg" height="72" alt="Bash" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/typescript.svg" /><img src="logos/light/typescript.svg" height="72" alt="TypeScript" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/node-js.svg" /><img src="logos/light/node-js.svg" height="72" alt="Node.js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/php.svg" /><img src="logos/light/php.svg" height="72" alt="PHP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/sql.svg" /><img src="logos/light/sql.svg" height="72" alt="SQL" /></picture>
   <br /><br />
-  <p><strong>Application Background</strong></p>
-  <img src="https://skillicons.dev/icons?i=python,bash,typescript,nodejs,php,postgres" alt="Python, Bash, TypeScript, Node.js, PHP, PostgreSQL" />
+  <p><strong>Studying now</strong></p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/aws.svg" /><img src="logos/light/aws.svg" height="72" alt="AWS" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/terraform.svg" /><img src="logos/light/terraform.svg" height="72" alt="Terraform" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="logos/dark/prometheus.svg" /><img src="logos/light/prometheus.svg" height="72" alt="Prometheus" /></picture>
 </div>
 
-## Open To
+## Projects
 
-Security Engineering, Cloud Security, and DevSecOps.
+- [**devsecops-pipeline-demo**](https://github.com/gabrielfrdev/devsecops-pipeline-demo): a pipeline with eight security and quality checks, around a small Node.js API
+- [**api-risk-analyzer**](https://github.com/gabrielfrdev/api-risk-analyzer): a Python command that finds API routes with missing security controls
+- [**secure-passhash**](https://github.com/gabrielfrdev/secure-passhash): a PHP command that hashes passwords with Argon2id, published on [Packagist](https://packagist.org/packages/gabrielfrdev/secure-passhash)
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/gabrielferreiradevsec/">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-</div>
+## Open source
+
+- [**Prowler**](https://github.com/prowler-cloud/prowler/pull/12506), a cloud security tool: added the cluster name to its Kubernetes compliance reports (merged)
