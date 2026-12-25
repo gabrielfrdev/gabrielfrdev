@@ -53,3 +53,4 @@ Open to work, remote or on-site.
 ## Open source
 
 - [**Prowler**](https://github.com/prowler-cloud/prowler/pull/12506), a cloud security tool: added the cluster name to its Kubernetes compliance reports (merged)
+- [**mp-units**](https://github.com/mpusz/mp-units/pull/1061), a C++ library proposed for C++29: made its GitHub Actions workflows safer, with read-only permissions, time limits, and pinned actions (merged)
